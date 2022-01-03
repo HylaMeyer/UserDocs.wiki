@@ -10,5 +10,6 @@ Table of contents
 
 ![This is some info](https://github.com/HylaMeyer/UserDocs/blob/main/LockScreen3%5B1%5D.png)
 
-My topic Title
+# My topic Title
+
 Email [hyla@gmail.com](mailto:hyla@gmail.com)
