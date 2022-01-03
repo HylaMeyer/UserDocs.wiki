@@ -1,5 +1,5 @@
 Table of contents
-1. [My topic Title](My-topic-Title)
+1. [My topic Title](https://github.com/HylaMeyer/UserDocs/wiki#my-topic-title)
 
 # Introduction
 ## Welcome to my user docs
