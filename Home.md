@@ -28,9 +28,9 @@ Ask your Microsoft Administration team to set up your shared mailbox on the doma
 1. Click OK to save.
 
 ### Set Forwarding
-Click File tab
-Select the Exchange account to work on. 
-Click Rules and Alerts
-Click New Rule…
-Choose the parameters of forwarding
-Click Finish to save
+1. Click File tab
+1. Select the Exchange account to work on. 
+1. Click Rules and Alerts
+1. Click New Rule…
+1. Choose the parameters of forwarding
+1. Click Finish to save
