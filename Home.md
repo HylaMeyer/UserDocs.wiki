@@ -15,7 +15,7 @@ Ask your Microsoft Administration team to set up your shared mailbox on the doma
 1. Open Outlook
 1. Click File tab
 1. Click Add Account
-1. Type the email address click Connect
+1. Type the email address and password, click Connect
 1. Close Outlook 
 1. Open Outlook to initiate the new account
 
