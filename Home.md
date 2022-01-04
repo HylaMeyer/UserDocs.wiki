@@ -19,7 +19,8 @@ Ask your Microsoft Administration team to set up your shared mailbox on the doma
 1. Close Outlook 
 1. Open Outlook to initiate the new account
 
-### Set Automatic Replies for specific email address
+`This should be linked to - to prevent duplication`
+### Set Automatic Replies
 1. Click File Tab
 1. Select the Exchange account to work on.
 1. Click Automatic Replies 
@@ -27,7 +28,7 @@ Ask your Microsoft Administration team to set up your shared mailbox on the doma
 1. Set desired parameter
 1. Click OK to save.
 
-### Set Forwarding
+### Set up e-mail Forwarding
 1. Click File tab
 1. Select the Exchange account to work on. 
 1. Click Rules and Alerts
